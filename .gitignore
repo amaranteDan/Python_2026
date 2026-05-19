@@ -1,0 +1,17 @@
+# Arquivos de ambiente virtual
+venv 
+.env
+
+# Arquivos de cache
+__pycache__/
+*.py[cod]
+
+# Arquivos de desenvolvimento
+*.log
+*.swp
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.pyc
